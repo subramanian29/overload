@@ -1,0 +1,41 @@
+/* Text sizes use container units (cqw) so the card scales like an image wherever it is placed. */
+.workout-poster {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.workout-poster__image { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.workout-poster__date {
+  position: absolute;
+  top: 7cqw;
+  left: 7cqw;
+  font-size: 6cqw;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.workout-poster__caption {
+  position: absolute;
+  right: 7cqw;
+  bottom: 5cqw;
+  left: 7cqw;
+  display: flex;
+  flex-direction: column;
+}
+
+.workout-poster__title {
+  font-family: Anton, sans-serif;
+  font-size: 15cqw;
+  line-height: 1.1;
+  letter-spacing: 0.5cqw;
+  text-transform: uppercase;
+}
+.workout-poster__title--long { font-size: 11cqw; }
+
+.workout-poster__type { font-size: 5.5cqw; font-weight: 500; opacity: 0.75; }

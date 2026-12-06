@@ -1,0 +1,13 @@
+/* Bootstrap dark mode (data-bs-theme="dark" on <html>) with a slate, cinematic palette. */
+[data-bs-theme='dark'] {
+  --bs-body-bg: #14181c;
+  --bs-body-bg-rgb: 20, 24, 28;
+  --bs-tertiary-bg: #1c2228;
+  --bs-tertiary-bg-rgb: 28, 34, 40;
+  --bs-border-color: #2c343c;
+  --bs-body-font-family: Figtree, system-ui, sans-serif;
+}
+
+.modal { --bs-modal-bg: var(--bs-tertiary-bg); }
+
+.font-display { font-family: Anton, sans-serif; letter-spacing: 3px; }
